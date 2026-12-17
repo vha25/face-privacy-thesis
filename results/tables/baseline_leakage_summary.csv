@@ -1,0 +1,7 @@
+metric,value
+stolen_templates,158
+query_images,786
+correct_rank1,786
+incorrect_rank1,0
+rank1_accuracy,1.0
+rank5_accuracy,1.0

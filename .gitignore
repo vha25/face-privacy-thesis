@@ -1,0 +1,37 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Local datasets and biometric data
+data/
+embeddings/
+
+# Secret keys and account data
+config/keys/
+storage/
+attack_data/
+experiment2_backups/
+
+# Temporary and old files
+trash/
+
+# Local environment
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Large model files
+*.onnx
+*.pt
+*.pth
+*.model

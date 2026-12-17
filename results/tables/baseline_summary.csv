@@ -1,0 +1,11 @@
+metric,value
+identities,158
+enrollment_images,785
+probe_images,786
+genuine_comparisons,786
+impostor_comparisons,123402
+auc,0.999999989690081
+eer_approx,4.05179818803585e-06
+eer_threshold_approx,0.42799633741378784
+fmr_at_eer_threshold,8.1035963760717e-06
+fnmr_at_eer_threshold,0.0
